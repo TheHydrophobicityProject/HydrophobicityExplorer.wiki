@@ -1,6 +1,4 @@
-Welcome to the HydrophobicityExplorer Installation
-
-General Steps
+**Installation of HydrophobicityExplorer**
 
 This project uses conda to manage dependencies. You can install this package through conda or using git.
 
@@ -8,7 +6,8 @@ First:
 Install conda using the [official guide](https://conda.io/projects/conda/en/latest/user-guide/install/index.html).
 
 Then, if you are using Windows, follow the additional steps for that operating system. For other Linux or [windows subsystem for linux](https://docs.microsoft.com/en-us/windows/wsl/about), just open a terminal. Windows users should press the Windows Key, then search for and open Anaconda Prompt.
-Install with conda
+
+**Install with conda**
 
     Create the environment and install the dependencies. You may replace the argument after -n with any environment name you wish.
     conda create -c conda-forge -c scohenjanes -n mhp-env mhp
