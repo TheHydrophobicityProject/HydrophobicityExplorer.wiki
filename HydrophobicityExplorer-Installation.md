@@ -1,17 +1,22 @@
-As shown below, HydrophobicityExplorer can be installed through conda or using git.
+**Windows Installation**
 
-First:
-Install conda using the [official guide](https://conda.io/projects/conda/en/latest/user-guide/install/index.html).
+     Install Anaconda Navigator (https://docs.anaconda.com/free/navigator/install/). This package is free for academic institutions.
 
-Then, if you are using Windows, follow the additional steps for that operating system. For other Linux or [windows subsystem for linux](https://docs.microsoft.com/en-us/windows/wsl/about), just open a terminal. Windows users should press the Windows Key, then search for and open Anaconda Prompt.
+     After installation, Windows users should press the Windows Key (on lower left), then search for and open Anaconda Powershell Prompt. This window will run the commands for installation. 
+     
+     As shown below, HydrophobicityExplorer can be installed through conda or using git.
 
 **Install with conda**
 
-    Create the environment and install the dependencies. You may replace the argument after -n with any environment name you wish.
-    conda create -c conda-forge -c scohenjanes -n mhp-env mhp
+    1) In the Anaconda Powershell Prompt, type the following: conda create -c conda-forge -c scohenjanes -n mhp-env mhp
 
-    Activate the environment
-    conda activate mhp-env
+    Anaconda Navigator will create the environment and install the dependencies. 
+    
+    You may replace the argument after -n with any environment name you wish.
+
+    2) To activate the environment in the Anaconda Powershell, type: conda activate mhp-env
+
+    For additional information: Install conda using the [official guide](https://conda.io/projects/conda/en/latest/user-guide/install/index.html).
 
 **Install with Git**
 
