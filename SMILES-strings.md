@@ -1,0 +1,3 @@
+Under construction...
+
+Monomers are designated as SMILES strings. During a calculation, an oligomer or polymer is constructed using the SMILES string for the monomer. 
