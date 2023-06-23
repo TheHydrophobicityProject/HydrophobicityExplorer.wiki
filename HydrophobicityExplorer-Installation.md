@@ -24,7 +24,7 @@ Extra Step For Windows
 
     Install [git for Windows](https://git-scm.com/download/win)
 
-**Steps For All Users**
+Steps For All Users
 
     Clone the repository
     git clone https://github.com/scohenjanes5/MHP.git
