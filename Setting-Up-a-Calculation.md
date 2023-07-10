@@ -21,8 +21,14 @@ Open mhpSettings.json. Change "Size-dependent-stats.png" and to the name of your
     "plot_Filename":"Size-dependent-stats.png" #name of plot.
 }
 
-2) Construct the command line and run the calcuation.
 
-3) Consider moving the saved files to another folder. 
+Construct the command line. See wiki page on Homopolymers for more details.
+     For example: makePol -n 10 -m "CC" -p -v -c MHP
+
+Run the calculation.
+
+
+Consider moving the saved files to another folder. 
+
 
 More information is forthcoming. 
