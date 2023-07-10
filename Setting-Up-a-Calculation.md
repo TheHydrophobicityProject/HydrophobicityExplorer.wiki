@@ -1,4 +1,6 @@
-1) Open the mhpSetting.json file  present in the working directory. Change "Size-dependent-stats.png" to the name of your calculation and adjust the following parameters:
+Find the working directory in C:\Users. Usually, the working directory is C:\Users\name where name is a user ID. 
+
+Open mhpSettings.json. Change "Size-dependent-stats.png" and to the name of your calculation and adjust the following parameters:
 
      {    "opt_numConfs":5, #The number of conformations you would like to generate. Increasing this greatly increases run time.
 
