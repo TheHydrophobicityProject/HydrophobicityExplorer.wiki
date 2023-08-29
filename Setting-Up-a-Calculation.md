@@ -1,6 +1,6 @@
 Find the working directory in C:\Users. Usually, the working directory is C:\Users\name where name is a user ID. 
 
-For version 0.1.4.0, open HXSettings.json. For version 0.1.3.3, open mhpSettings.json. Change "Size-dependent-stats.png" and to the name of your calculation and adjust the following parameters:
+For version 0.1.4.0, open HXSettings.json. For versions 0.1.3.4 (and older versions), open mhpSettings.json. Change "Size-dependent-stats.png" and to the name of your calculation and adjust the following parameters:
 
      {    "opt_numConfs":5, #The number of conformations that will be generated. As number of monomer units increases, increase value.
 
