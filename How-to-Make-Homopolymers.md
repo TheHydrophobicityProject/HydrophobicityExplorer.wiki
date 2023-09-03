@@ -1,5 +1,5 @@
-**Using the powershell prompt:**
-
+**Using the powershell prompt, input a makePol string:**
+     
 **Flags:**
 -n number of monomers
 
