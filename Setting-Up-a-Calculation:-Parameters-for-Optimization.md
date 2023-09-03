@@ -1,6 +1,12 @@
-Find the working directory in C:\Users. Usually, the working directory is C:\Users\name where name is a user ID. 
+For version 0.1.4.0, makePol commands will use a set of default parameters, such as the number of conformations and iterations during optimization of polymer structures. 
 
-For version 0.1.4.0, open HXSettings.json. For versions 0.1.3.4 (and older versions), open mhpSettings.json. Change "Size-dependent-stats.png" and to the name of your calculation and adjust the following parameters:
+To view these default parameters, input HXSettings -s or HXSettings --show into the powershell prompt. 
+
+To change parameters, input HXSettings -w or HXSettings --write to create a HXSettings.json file in the working directory. Usually, the working directory is C:\Users\user_ID. 
+
+If the program detects a HXSettings.json file in the working directory, then the default parameters will be replaced with numerical values in HXSettings.json.
+
+For version 0.1.3.4 (and older versions), input mhpSettings -w or mhpSettings --write in the powershell prompt to create a mhpSettings.json file in the working directory. Here are the default numerical values in mhpSettings.json. Additional comments on each parameter are also shown:
 
      {    "opt_numConfs":5, #The number of conformations that will be generated. As number of monomer units increases, increase value.
 
@@ -23,7 +29,7 @@ For version 0.1.4.0, open HXSettings.json. For versions 0.1.3.4 (and older versi
 
 
 Construct the command line. See wiki page on Homopolymers for more details.
-     For example: makePol -n 10 -m "CC" -p -v -c MHP
+
 
 Run the calculation.
 
